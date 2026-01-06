@@ -1,0 +1,142 @@
+body {
+  display: flex;
+  justify-content: center;
+  background-color: blanchedalmond;
+}
+.app-container {
+  width: 26em;
+  height: 30em;
+  margin-top: 6em;
+  background-color: white;
+  border-radius: 1em;
+  box-shadow: 1px 2px 3px 3px #909090;
+  background-color: lightblue;
+  background-size: cover;
+}
+.heading {
+  padding-left: 12px;
+  height: 4em;
+  align-content: center;
+  margin-top: auto;
+  border-radius: inherit;
+  background-color: darkblue;
+  color: aliceblue;
+  font-family: cursive;
+  font-size: xx-large;
+}
+.input-section{
+  display:flex;
+  align-items: center;
+  justify-content: center;
+ }
+#taskInput {
+  width: 20em;
+  height: 3em;
+  border: none;
+  border-radius: 5px;
+  box-shadow: -1px 2px 1px #909090;
+  color: darkblue;
+  font-family: cursive;
+  font-size: smaller;
+  font-weight: 200;
+}
+#taskInput:focus {
+  outline: none;
+}
+.Btn {
+  height: 3em;
+  background-color: white;
+  border-radius: 5px;
+  border: none;
+  box-shadow: -1px 2px 1px #909090;
+  font-family: cursive;
+  font-size: smaller;
+  font-weight: 200;
+}
+.Btn:hover {
+  background-color: darkblue;
+  color: aliceblue;
+  cursor: pointer;
+}
+#addTaskBtn {
+  width: 5em;
+  margin-left:5px;
+}
+#taskList {
+  border: 1px solid darkgrey;
+  border-radius: 7px;
+  box-shadow: 1px 1px #909090;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  justify-self: center;
+  height: 10em;
+  width: 17em;
+  overflow-y: auto;
+  font-family: cursive;
+  font-size: large;
+  font-weight: 200;
+}
+#taskList ul {
+  margin-left: -5rem;
+}
+.emptyTaskList{
+  font-family: cursive;
+  font-size: large;
+  font-weight: 200;
+}
+#taskList li {
+  font-family: cursive;
+  font-size: large;
+  font-weight: 200;
+  display: contents;
+  overflow-wrap: break-word;
+}
+#clearAllBtn {
+  width: 6em;
+  margin-left: 12em;
+}
+#ActionBtnPanel {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  margin-top: -1em;
+  align-items: flex-start;
+}
+
+.actionBtn {
+  height: auto;
+  border-radius: 2px;
+  font-size: small;
+  margin: 0 5px 0 3px;
+}
+
+.completed{
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+#EditText {
+    display: block;
+    margin: 0.3em 0 0 0.8em;
+    height: 1.5em;
+    width: auto;
+    border: none;
+    border-radius: 3px;
+    box-shadow: -1px 2px 1px #909090;
+    color: darkblue;
+    font-family: cursive;
+    font-size: smaller;
+    font-weight: 200;
+}
+
+#saveEditBtn {
+    margin: -5px 3px 0 0;
+}
+#cancelEditBtn {
+    margin: -5px 5px 0 3px;
+}
+.editActionBtn {
+  height: auto;
+  border-radius: 2px;
+  font-size: small;
+}
